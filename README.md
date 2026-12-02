@@ -44,24 +44,28 @@
 <table width="100%">
   <tr>
 <td width="33%" valign="top">
-      <a href="https://juejin.cn/post/7714143699672776739" target="_blank">端侧AI实现：别急着上传，先看看这张图干不干净</a>
+      <a href="https://juejin.cn/post/7714143699672776739" target="_blank"><img src="assets/rex-platform-posts/juejin/597f5050515d25c4.png" width="100%" alt="端侧AI：我做了一个图片隐私预检组件"></a><br>
+<a href="https://juejin.cn/post/7714143699672776739" target="_blank">端侧AI：我做了一个图片隐私预检组件</a>
       <br>
-      1小时前
+      1天前
     </td>
 <td width="33%" valign="top">
-      <a href="https://juejin.cn/post/7703745723029635110" target="_blank">零开销 AI 数字人方案｜Live2D 数字人驱动方案分享</a>
+      <a href="https://juejin.cn/post/7703745723029635110" target="_blank"><img src="assets/rex-platform-posts/juejin/9709eb6e6b90c274.png" width="100%" alt="零开销 AI 数字人方案｜Live2D 数字人驱动方案分享"></a><br>
+<a href="https://juejin.cn/post/7703745723029635110" target="_blank">零开销 AI 数字人方案｜Live2D 数字人驱动方案分享</a>
       <br>
-      28天前
+      29天前
     </td>
 <td width="33%" valign="top">
-      <a href="https://juejin.cn/post/7701250324648263699" target="_blank">用一个小项目，学会开发 MCP</a>
+      <a href="https://juejin.cn/post/7701250324648263699" target="_blank"><img src="assets/rex-platform-posts/juejin/28d9cc41944fafde.png" width="100%" alt="用一个小项目，学会开发 MCP"></a><br>
+<a href="https://juejin.cn/post/7701250324648263699" target="_blank">用一个小项目，学会开发 MCP</a>
       <br>
       1个月前
     </td>
   </tr>
   <tr>
 <td width="33%" valign="top">
-      <a href="https://juejin.cn/post/7698620704770392127" target="_blank">项目要介绍片的话，可以试试这个 Skill</a>
+      <a href="https://juejin.cn/post/7698620704770392127" target="_blank"><img src="assets/rex-platform-posts/juejin/13f6c9dcf333f0b8.png" width="100%" alt="项目要介绍片的话，可以试试这个 Skill"></a><br>
+<a href="https://juejin.cn/post/7698620704770392127" target="_blank">项目要介绍片的话，可以试试这个 Skill</a>
       <br>
       1个月前
     </td>
@@ -86,7 +90,8 @@
       11个月前
     </td>
 <td width="33%" valign="top">
-      <a href="https://juejin.cn/post/7586686861390757939" target="_blank">纯算法AEC：播录并行场景的回声消除实战笔记</a>
+      <a href="https://juejin.cn/post/7586686861390757939" target="_blank"><img src="assets/rex-platform-posts/juejin/aa82913f8e594285.png" width="100%" alt="纯算法AEC：播录并行场景的回声消除实战笔记"></a><br>
+<a href="https://juejin.cn/post/7586686861390757939" target="_blank">纯算法AEC：播录并行场景的回声消除实战笔记</a>
       <br>
       11个月前
     </td>
