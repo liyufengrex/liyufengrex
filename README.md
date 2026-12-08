@@ -47,7 +47,7 @@
       <a href="https://juejin.cn/post/7714143699672776739" target="_blank"><img src="assets/rex-platform-posts/juejin/597f5050515d25c4.png" width="100%" alt="端侧AI：我做了一个图片隐私预检组件"></a><br>
 <a href="https://juejin.cn/post/7714143699672776739" target="_blank">端侧AI：我做了一个图片隐私预检组件</a>
       <br>
-      5天前
+      6天前
     </td>
 <td width="33%" valign="top">
       <a href="https://juejin.cn/post/7703745723029635110" target="_blank"><img src="assets/rex-platform-posts/juejin/9709eb6e6b90c274.png" width="100%" alt="零开销 AI 数字人方案｜Live2D 数字人驱动方案分享"></a><br>
