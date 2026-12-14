@@ -47,7 +47,7 @@
       <a href="https://juejin.cn/post/7714143699672776739" target="_blank"><img src="assets/rex-platform-posts/juejin/597f5050515d25c4.png" width="100%" alt="端侧AI：我做了一个图片隐私预检组件"></a><br>
 <a href="https://juejin.cn/post/7714143699672776739" target="_blank">端侧AI：我做了一个图片隐私预检组件</a>
       <br>
-      11天前
+      13天前
     </td>
 <td width="33%" valign="top">
       <a href="https://juejin.cn/post/7703745723029635110" target="_blank"><img src="assets/rex-platform-posts/juejin/9709eb6e6b90c274.png" width="100%" alt="零开销 AI 数字人方案｜Live2D 数字人驱动方案分享"></a><br>
@@ -73,7 +73,7 @@
       <a href="https://juejin.cn/post/7618601991490306099" target="_blank"><img src="assets/rex-platform-posts/juejin/7bb5a86d8340a3d6.png" width="100%" alt="【实战篇】老板临时催包？人在外面没电脑，我的龙虾助理直接操办"></a><br>
 <a href="https://juejin.cn/post/7618601991490306099" target="_blank">【实战篇】老板临时催包？人在外面没电脑，我的龙虾助理直接操办</a>
       <br>
-      8个月前
+      9个月前
     </td>
 <td width="33%" valign="top">
       <a href="https://juejin.cn/post/7616340145881792550" target="_blank"><img src="assets/rex-platform-posts/juejin/f540d479dfd2f150.png" width="100%" alt="AI 能做些什么？我给闺女做的第一个AI游戏"></a><br>
