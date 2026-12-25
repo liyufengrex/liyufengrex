@@ -47,7 +47,7 @@
       <a href="https://juejin.cn/post/7714143699672776739" target="_blank"><img src="assets/rex-platform-posts/juejin/597f5050515d25c4.png" width="100%" alt="端侧AI：我做了一个图片隐私预检组件"></a><br>
 <a href="https://juejin.cn/post/7714143699672776739" target="_blank">端侧AI：我做了一个图片隐私预检组件</a>
       <br>
-      22天前
+      23天前
     </td>
 <td width="33%" valign="top">
       <a href="https://juejin.cn/post/7703745723029635110" target="_blank"><img src="assets/rex-platform-posts/juejin/9709eb6e6b90c274.png" width="100%" alt="零开销 AI 数字人方案｜Live2D 数字人驱动方案分享"></a><br>
@@ -87,7 +87,7 @@
       <a href="https://juejin.cn/post/7587254134400270345" target="_blank"><img src="assets/rex-platform-posts/juejin/a41302d12c75ea15.png" width="100%" alt="把手机变成听诊器！摄像头 30 秒隔空测心率 - 开箱即用"></a><br>
 <a href="https://juejin.cn/post/7587254134400270345" target="_blank">把手机变成听诊器！摄像头 30 秒隔空测心率 - 开箱即用</a>
       <br>
-      12个月前
+      1年前
     </td>
 <td width="33%" valign="top">
       <a href="https://juejin.cn/post/7586686861390757939" target="_blank"><img src="assets/rex-platform-posts/juejin/aa82913f8e594285.png" width="100%" alt="纯算法AEC：播录并行场景的回声消除实战笔记"></a><br>
